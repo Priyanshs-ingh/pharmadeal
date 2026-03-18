@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"E:/pharmadeal\" && npx create-expo-app@latest pharmadeal-app --template blank 2>&1 | tail -5)",
+      "Bash(cd \"E:/pharmadeal/pharmadeal-app\" && npx expo export --platform web 2>&1 | tail -25)",
+      "Bash(taskkill //F //IM node.exe 2>/dev/null; echo \"killed\")",
+      "Bash(cd E:/pharmadeal/pharmadeal-app && npx expo install react-native-safe-area-context 2>&1 | tail -5)"
+    ]
+  }
+}
